@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        CLUB AVENTUREROS
+    </title>
+    <link rel="stylesheet" href="public/css/style.css">
+    <link rel="stylesheet" href="./public/vendor/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+</head>
+
+<body>
+    <header class="bg-primary text-white text-center py-4">
+        <h1>Club de Aventureros Softwarianos</h1>
+        <p>APRENDE SOBRE LA PROGRAMACION Y EL MUNDO DIGITAL</p>
+        <figure>
+            <img src="./public/img/EXAMEN.jpeg" alt="Logo del club" width="200" height="200">
+        </figure>
+    </header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">CLUB</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link active" aria-current="page" href="#">INICIO</a>
+                    <a class="nav-link" href="#">ACTIVIDADES</a>
+                    <a class="nav-link" href="#">CONTACTO</a>
+                    <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Siguenos</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section>
+            <h2 class="text-center mb-4">FORMULARIO REGISTRO</h2>
+            <form method="get" action="server.html" class="border p-4 rounded">
+                <fieldset>
+                    <legend>INFORAMCION PERSONAL</legend>
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre Completo</label>
+                        <input type="text" class="form-control" id="nombre" name="nombre" value="Sariel Peralta"
+                            title="SOLO LETRAS Y ESPACIOS" placeholder="Ingresa tu nombre completo" required
+                            minlength="3" maxlength="50" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+"
+                            >
+                        <small>ESTE CAMPO ES NECESARIO OJO</small>
+                    </div>
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">Correo electronico</label>
+                        <input type="email" class="form-control" id="correo" name="correo"
+                            value="sari_peralta@gmail.com" placeholder="ejemplo@correo.com"
+                            title="Sigue el ejemplo propuesto" required>
+                        <small>ESTE CAMPO ES NECESARIO OJO</small>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Contrasenia</label>
+                        <input type="password" class="form-control" id="password" name="password" value="Sariel123@"
+                            placeholder="Crea una contraseña segura"
+                            title="Usa al menos una mayuscula, una minuscula, un numero y un simbolo para poder validar la contrasenia. y 8 caracteres"
+                            required minlength="8" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&]).{8,}">
+                        <small class="text-muted">
+                            Usa al menos una mayuscula, una minuscula, un numero y un simbolo para poder validar la
+                            contrasenia.En 8 caracteres OJO como esto: Sariel123@
+                        </small>
+                    </div>
+                    <div class="mb-3">
+                        <label for="confirmar" class="form-label">Confirmar contrasenia</label>
+                        <input type="password" class="form-control" id="confirmar" name="confirmar" value="Sariel123@"
+                            placeholder="Vuelve a escribir la contrasenia" required
+                            pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&]).{8,}">
+                    </div>
+                    <div class="mb-3">
+                        <label for="edad" class="form-label">Edad</label>
+                        <input type="number" class="form-control" id="edad" name="edad" value="20" min="10" max="100" title="Ingrese su edad"
+                            required>
+                        <small>ESTE CAMPO ES NECESARIO OJO</small>
+                    </div>
+                    <div class="mb-3">
+                        <label for="pais" class="form-label">Pais</label>
+                        <select id="pais" name="pais" required>
+                            <option value="Ecuador" selected>Ecuador</option>
+                            <option value="Japon">Japon</option>
+
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Genero</label><br>
+                        <label for="masculino">Masculino</label>
+                        <input type="radio" name="genero" id="masculino" value="Masculino" checked required>
+                        <label for="femenino">Femenino</label>
+                        <input type="radio" name="genero" id="femenino" value="Femenino" required>
+                        <label for="nose">NOSE</label>
+                        <input type="radio" name="genero" id="nose" value="nose" required>
+
+                    </div>
+                    <div class="mb-3 form-check">
+
+                        <label class="form-check-label" for="exampleCheck1">ACEPTO LOS TERMINOS Y CONDICIONES</label>
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                    <button type="reset" class="btn btn-secondary">Limpiar</button>
+                </fieldset>
+            </form>
+
+        </section>
+    </main>
+    <aside class="text-center">
+        <h3>Beneficios de unirte al club</h3>
+        <ul>
+            <li>Aprender sobre la tecnologia</li>
+            <li>Formar parte de nuestra comunidad</li>
+        </ul>
+    </aside>
+    <footer class="text-center">
+        <hr>
+        <p clas>DERECHOS RESERVADOS A SARIEL PERALTA</p>
+    </footer>
+</body>
+
+</html>
